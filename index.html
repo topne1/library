@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Наукова бібліотека ХНУРЕ</title>
+</head>
+<body>
+
+<table width="100%" border="0" cellpadding="10">
+  <tr>
+    <td colspan="3" align="center">
+      <img src="img/library.jpg" alt="Бібліотека ХНУРЕ" width="250">
+      <h1>Наукова бібліотека ХНУРЕ</h1>
+      <p>Харківський національний університет радіоелектроніки</p>
+      <hr>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="20%" valign="top">
+      <h3>Меню</h3>
+      <ul>
+        <li><a href="#about">Про бібліотеку</a></li>
+        <li><a href="#book">Книга місяця</a></li>
+        <li><a href="#quote">Формула місяця</a></li>
+        <li><a href="#readers">Читачі книги</a></li>
+        <li><a href="#form">Запис до бібліотеки</a></li>
+      </ul>
+      <h3>Правила</h3>
+      <ul>
+        <li><a href="rules.html">Правила користування</a></li>
+        <li><a href="rules.html#borrowing">&rarr; Як взяти книгу додому</a></li>
+        <li><a href="rules.html#return">&rarr; Терміни повернення</a></li>
+      </ul>
+    </td>
+
+    <td width="60%" valign="top">
+      <h2 id="about">Про бібліотеку</h2>
+      <p>
+        Наукова бібліотека ХНУРЕ - навчальна та наукова література для студентів і викладачів університету. У бібліотеці є підручники, посібники,
+        періодичні видання та електронні ресурси. Записатися до бібліотеки може кожен студент, заповнивши <a href="#form">форму нижче</a>.
+        Викладачі та співробітники можуть отримувати книги без попереднього запису
+      </p>
+      <h2 id="book">Книга місяця</h2>
+      <p>
+        <b>Шаповал Н. О., Буруніна Ж. Ю.</b>
+        &laquo;Механіка: навчальний посібник для студентів дистанційної та заочної форми навчання&raquo;. - Миколаїв, 2025.
+      </p>
+
+      <table border="1" cellpadding="5">
+        <caption><b>Зміст книги</b></caption>
+        <tr>
+          <th>Розділ</th>
+          <th>Сторінка</th>
+        </tr>
+        <tr><td>Розділ 1. Кінематика</td><td align="center">5</td></tr>
+        <tr><td>Розділ 2. Динаміка матеріальної точки. Закони Ньютона</td><td align="center">20</td></tr>
+        <tr><td>Розділ 3. Закони збереження імпульсу і моменту імпульсу</td><td align="center">41</td></tr>
+        <tr><td>Розділ 4. Динаміка обертального руху твердого тіла</td><td align="center">55</td></tr>
+        <tr><td>Розділ 5. Закон збереження механічної енергії</td><td align="center">68</td></tr>
+        <tr><td>Додатки</td><td align="center">79</td></tr>
+        <tr><td>Рекомендована література</td><td align="center">100</td></tr>
+      </table>
+
+      <h2 id="quote">Формула місяця</h2>
+      <p>
+        <b><i>E</i>=<i>mc</i><sup>2</sup></b>, where <b>E</b> - energy of the object,
+        <b>m</b> - it's mass, <b>c</b> - speed of light in vacuum,
+        equals to 299,792,458 <i>m/s</i>
+      </p>
+
+      <h2 id="readers">Читачі книги</h2>
+      <p>
+        <label for="reader">Показати список студентів, які зараз читають книгу:</label>
+        <select id="reader" name="reader">
+          <option>Волков Олег</option>
+          <option>Коваленко Анна</option>
+          <option>Мельник Дмитро</option>
+          <option>Шевченко Марія</option>
+          <option>Бондаренко Артем</option>
+        </select>
+      </p>
+
+      <h2 id="form">Запис до бібліотеки</h2>
+      <form action="#" method="get">
+        <p>
+          <label for="name">ПІБ:</label><br>
+          <input type="text" id="name" name="name" placeholder="Волков Олег Сергійович" required>
+        </p>
+        <p>
+            <label for="birth-day">Дата народження:</label><br>
+            <input type="number" id="birth-day" name="birth-day" min="1" max="31" placeholder="дд">
+            .
+            <select id="birth-month" name="birth-month" aria-label="Місяць">
+                <option>01</option>
+                <option>02</option>
+                <option>03</option>
+                <option>04</option>
+                <option>05</option>
+                <option>06</option>
+                <option>07</option>
+                <option>08</option>
+                <option>09</option>
+                <option>10</option>
+                <option>11</option>
+                <option>12</option>
+            </select>
+            .
+            <input type="number" id="birth-year" name="birth-year" min="1950" max="2026" placeholder="рррр">
+        </p>
+        <p>
+          Стать:<br>
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">чоловіча</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">жіноча</label>
+        </p>
+        <p>
+          <label for="faculty">Факультет:</label><br>
+          <select id="faculty" name="faculty">
+            <option>Комп'ютерної інженерії та інформаційних технологій</option>
+            <option>Комп'ютерних наук</option>
+            <option>Автоматизації, комп'ютерно-інтегрованих технологій та систем</option>
+            <option>Інформаційно-аналітичних технологій та менеджменту</option>
+            <option>Кібербезпеки</option>
+            <option>Інформаційних радіотехнологій і медіаінженерії</option>
+          </select>
+        </p>
+        <p>
+          <label for="group">Група:</label><br>
+          <input type="text" id="group" name="group" placeholder="КІУКІ-24-2">
+        </p>
+        <p>
+          <label for="course">Курс:</label><br>
+          <select id="course" name="course">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+        </p>
+        <p>
+          <label for="card">№ студентського квитка:</label><br>
+          <input type="text" id="card" name="card">
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="name@nure.ua">
+        </p>
+        <p>
+          <label for="phone">Телефон:</label><br>
+          <input type="tel" id="phone" name="phone" placeholder="+380...">
+        </p>
+        <p>
+          Розділи літератури, що цікавлять:<br>
+          <input type="checkbox" id="phys" name="topics" value="physics">
+          <label for="phys">Фізика</label><br>
+          <input type="checkbox" id="math" name="topics" value="math">
+          <label for="math">Математика</label><br>
+          <input type="checkbox" id="prog" name="topics" value="programming">
+          <label for="prog">Програмування</label><br>
+          <input type="checkbox" id="elec" name="topics" value="electronics">
+          <label for="elec">Електроніка</label>
+        </p>
+        <p>
+          <label for="comment">Коментар:</label><br>
+          <textarea id="comment" name="comment" rows="4" cols="40"></textarea>
+        </p>
+        <p>
+          <button type="submit">Записатися</button>
+          <button type="reset">Очистити</button>
+        </p>
+      </form>
+
+    </td>
+    <td width="20%" valign="top">
+      <h3>Години роботи</h3>
+      <p>
+        Пн-Пт: 9:00-17:00<br>
+        Сб: 9:00-14:00<br>
+        Нд: вихідний
+      </p>
+      <h3>Нові надходження</h3>
+      <ul>
+        <li>&laquo;Механіка&raquo; (2025)</li>
+        <li>&laquo;Основи програмування&raquo;</li>
+        <li>&laquo;Вища математика&raquo;</li>
+      </ul>
+      <h3>Адреса</h3>
+      <p>м. Харків, просп. Науки, 14</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="3" align="center">
+      <hr>
+      <p>&copy; 2026 Навчальний проєкт. Лабораторна робота №1. Волков Олег, група КІУКІ-24-2</p>
+    </td>
+  </tr>
+</table>
+</body>
+</html>
